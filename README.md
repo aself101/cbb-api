@@ -982,6 +982,17 @@ npm run cbb -- --games --year 2025
 
 **Disclaimer:** This project is an independent community wrapper and is not affiliated with collegebasketballdata.com.
 
+## Responsible Use
+
+This package includes built-in rate limiting (2-7 second delays between requests), but users are ultimately responsible for how they use this tool. Please:
+
+- **Respect rate limits** - Avoid excessive requests that could burden the server
+- **Use reasonably** - Fetch only the data you need, when you need it
+- **Cache appropriately** - Store fetched data locally rather than re-fetching repeatedly
+- **Follow terms of service** - Comply with collegebasketballdata.com's usage policies
+
+Abuse of this package (e.g., excessive requests, circumventing access controls) may result in your API key being revoked or your account being suspended. The maintainers of this package are not responsible for any consequences arising from misuse.
+
 ## License
 
 MIT
