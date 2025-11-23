@@ -1,0 +1,58 @@
+{
+  "name": "cbb-api",
+  "version": "1.0.0",
+  "description": "College Basketball Data API wrapper - REST API client for collegebasketballdata.com with CLI",
+  "main": "api.js",
+  "type": "module",
+  "bin": {
+    "cbb": "cli.js"
+  },
+  "exports": {
+    ".": "./api.js",
+    "./api": "./api.js",
+    "./utils": "./utils.js",
+    "./config": "./config.js"
+  },
+  "files": [
+    "api.js",
+    "cli.js",
+    "utils.js",
+    "config.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "cbb": "node cli.js",
+    "cbb:help": "node cli.js --help",
+    "cbb:examples": "node cli.js --examples",
+    "test": "vitest run",
+    "test:watch": "vitest watch",
+    "test:coverage": "vitest run --coverage"
+  },
+  "keywords": [
+    "college-basketball",
+    "ncaa",
+    "basketball",
+    "statistics",
+    "sports-data",
+    "api-client",
+    "cli"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "commander": "^11.1.0",
+    "dotenv": "^16.3.1",
+    "winston": "^3.11.0"
+  },
+  "devDependencies": {
+    "@semantic-release/changelog": "^6.0.3",
+    "@semantic-release/git": "^10.0.1",
+    "@vitest/coverage-v8": "^4.0.10",
+    "semantic-release": "^24.2.9",
+    "vitest": "^4.0.10"
+  }
+}
